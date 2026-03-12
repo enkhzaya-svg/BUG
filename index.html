@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тус Солюшн | Хэрэглэгчийн Тусламжийн Төв</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+        .bg-primary { background-color: #003366; }
+        .text-primary { color: #003366; }
+        .section-anchor { scroll-margin-top: 80px; }
+        .hover-card:hover { transform: translateY(-5px); transition: all 0.3s ease; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 leading-relaxed">
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 bg-white/90 backdrop-blur-md shadow-sm border-b">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex items-center gap-2">
+                    <div class="bg-primary p-2 rounded-xl text-white shadow-lg shadow-blue-900/20">
+                        <i data-lucide="help-circle" class="w-6 h-6"></i>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="text-lg font-black tracking-tight text-primary leading-none">ТУС СОЛЮШН</span>
+                        <span class="text-[10px] uppercase font-bold text-slate-400 tracking-tighter">Тусламжийн Төв</span>
+                    </div>
+                </div>
+                <div class="hidden lg:flex space-x-6">
+                    <a href="#quick-help" class="text-sm font-bold text-slate-500 hover:text-blue-600 transition">Түгээмэл асуудал</a>
+                    <a href="#timeframe" class="text-sm font-bold text-slate-500 hover:text-blue-600 transition">Хүлээх хугацаа</a>
+                    <a href="#human-error" class="text-sm font-bold text-slate-500 hover:text-blue-600 transition">Хэн буруутай вэ?</a>
+                </div>
+                <a href="#report" class="bg-primary text-white px-6 py-2.5 rounded-xl text-sm font-bold hover:bg-blue-900 transition-all shadow-lg shadow-blue-900/20 flex items-center gap-2">
+                    <i data-lucide="message-square" class="w-4 h-4"></i> Асуудал мэдээлэх
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Header -->
+    <header class="bg-primary text-white py-20 px-4 relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-96 h-96 bg-blue-500/10 rounded-full -mr-48 -mt-48 blur-3xl"></div>
+        <div class="max-w-5xl mx-auto text-center relative z-10">
+            <h1 class="text-4xl md:text-6xl font-black mb-6 leading-tight tracking-tight">Танд ямар асуудал <span class="text-blue-400">тулгараад байна вэ?</span></h1>
+            <p class="text-blue-100 text-lg md:text-xl opacity-90 max-w-3xl mx-auto font-medium">
+                Програм ажиллахгүй байна уу, эсвэл хэрхэн ашиглахаа мэдэхгүй байна уу? Бид танд хамгийн энгийнээр тайлбарлаж, хурдан шийдвэрлэхэд тусална.
+            </p>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 py-16 sm:px-6 lg:px-8 space-y-24">
+
+        <!-- 1. Quick Help Section -->
+        <section id="quick-help" class="section-anchor">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-black text-primary mb-4 uppercase tracking-tight">Түгээмэл тохиолддог 6 асуудал</h2>
+                <p class="text-slate-500">Инженер рүү залгахаас өмнө эдгээрийг шалгаад үзээрэй</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Case 1: Login -->
+                <div class="bg-white p-8 rounded-[2rem] border shadow-sm hover-card">
+                    <div class="w-12 h-12 bg-blue-50 text-blue-600 rounded-2xl flex items-center justify-center mb-6">
+                        <i data-lucide="key"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-3 text-slate-800">Нэвтэрч болохгүй байна</h3>
+                    <p class="text-sm text-slate-500 leading-relaxed mb-4">Нууц үг буруу эсвэл таны эрх дууссан байж болзошгүй. Мөн том, жижиг үсгээ шалгаарай.</p>
+                    <div class="text-xs font-bold text-blue-600 bg-blue-50 px-3 py-2 rounded-lg inline-block">Шийдэл: Нууц үг сэргээх / Админдаа хандах</div>
+                </div>
+
+                <!-- Case 2: Data Missing -->
+                <div class="bg-white p-8 rounded-[2rem] border shadow-sm hover-card">
+                    <div class="w-12 h-12 bg-orange-50 text-orange-600 rounded-2xl flex items-center justify-center mb-6">
+                        <i data-lucide="database"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-3 text-slate-800">Мэдээлэл хадгалагдахгүй байна</h3>
+                    <p class="text-sm text-slate-500 leading-relaxed mb-4">Интернэт тасарсан үед хадгалах товч дарахад өгөгдөл очихгүй байх талтай. Сүлжээгээ шалгана уу.</p>
+                    <div class="text-xs font-bold text-orange-600 bg-orange-50 px-3 py-2 rounded-lg inline-block">Шийдэл: Интернэт шалгах / Refresh хийх</div>
+                </div>
+
+                <!-- Case 3: Performance -->
+                <div class="bg-white p-8 rounded-[2rem] border shadow-sm hover-card">
+                    <div class="w-12 h-12 bg-purple-50 text-purple-600 rounded-2xl flex items-center justify-center mb-6">
+                        <i data-lucide="zap"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-3 text-slate-800">Систем маш удаан байна</h3>
+                    <p class="text-sm text-slate-500 leading-relaxed mb-4">Хэт их дата шүүх эсвэл олон таб зэрэг нээсэн үед удаж болно. Хөтөч (Browser) дээрх кэшээ цэвэрлээрэй.</p>
+                    <div class="text-xs font-bold text-purple-600 bg-purple-50 px-3 py-2 rounded-lg inline-block">Шийдэл: Browser Cache цэвэрлэх</div>
+                </div>
+
+                <!-- Case 4: Sync Error -->
+                <div class="bg-white p-8 rounded-[2rem] border shadow-sm hover-card">
+                    <div class="w-12 h-12 bg-green-50 text-green-600 rounded-2xl flex items-center justify-center mb-6">
+                        <i data-lucide="refresh-cw"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-3 text-slate-800">Утас, компьютер зөрж байна</h3>
+                    <p class="text-sm text-slate-500 leading-relaxed mb-4">Гар утасны аппликейшн дээр хийсэн үйлдэл компьютер дээр харагдахгүй бол "Log out" хийгээд дахин ороорой.</p>
+                    <div class="text-xs font-bold text-green-600 bg-green-50 px-3 py-2 rounded-lg inline-block">Шийдэл: Апп-аа шинэчлэх (Update)</div>
+                </div>
+
+                <!-- Case 5: Permission -->
+                <div class="bg-white p-8 rounded-[2rem] border shadow-sm hover-card">
+                    <div class="w-12 h-12 bg-red-50 text-red-600 rounded-2xl flex items-center justify-center mb-6">
+                        <i data-lucide="lock"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-3 text-slate-800">Үйлдэл хийх эрх хүрэхгүй байна</h3>
+                    <p class="text-sm text-slate-500 leading-relaxed mb-4">Таны албан тушаал эсвэл хандах эрх тухайн цэс рүү орохыг хязгаарласан байна. Энэ бол програмын алдаа биш.</p>
+                    <div class="text-xs font-bold text-red-600 bg-red-50 px-3 py-2 rounded-lg inline-block">Шийдэл: Байгууллагын админдаа хандах</div>
+                </div>
+
+                <!-- Case 6: Filter -->
+                <div class="bg-white p-8 rounded-[2rem] border shadow-sm hover-card">
+                    <div class="w-12 h-12 bg-slate-100 text-slate-600 rounded-2xl flex items-center justify-center mb-6">
+                        <i data-lucide="filter"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-3 text-slate-800">Шүүлтүүр буруу ажиллаж байна</h3>
+                    <p class="text-sm text-slate-500 leading-relaxed mb-4">Хайлт хийхдээ хугацаа эсвэл нөхцөлөө буруу сонгосон байж болно. Бүх шүүлтүүрээ цэвэрлээд дахин оролдоно уу.</p>
+                    <div class="text-xs font-bold text-slate-600 bg-slate-100 px-3 py-2 rounded-lg inline-block">Шийдэл: Clear Filters / Шүүлтүүр цэвэрлэх</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Timeframe Section -->
+        <section id="timeframe" class="section-anchor">
+            <div class="bg-primary text-white rounded-[3rem] p-10 md:p-16 shadow-2xl relative overflow-hidden">
+                <div class="absolute bottom-0 right-0 w-80 h-80 bg-blue-400/10 rounded-full -mb-40 -mr-40 blur-3xl"></div>
+                
+                <div class="relative z-10 flex flex-col lg:flex-row gap-12 items-center">
+                    <div class="lg:w-1/2">
+                        <h2 class="text-3xl md:text-4xl font-black mb-6 leading-tight">Би хэр удаан <br><span class="text-blue-400">хүлээх вэ?</span></h2>
+                        <p class="text-blue-100 opacity-80 mb-8 leading-relaxed">
+                            Асуудал бүр өөр өөрийн гэсэн шийдвэрлэх хугацаатай байдаг. Бид хамгийн чухал асуудлыг нэн тэргүүнд засахаар ажилладаг.
+                        </p>
+                        <div class="space-y-4">
+                            <div class="flex items-center gap-4 bg-white/10 p-4 rounded-2xl border border-white/10 hover:bg-white/20 transition cursor-default">
+                                <span class="w-3 h-3 bg-red-500 rounded-full shadow-[0_0_10px_rgba(239,68,68,0.8)]"></span>
+                                <span class="font-bold">Критик (Ажил бүрэн зогссон):</span>
+                                <span class="ml-auto font-black text-red-300 underline">1-2 цаг</span>
+                            </div>
+                            <div class="flex items-center gap-4 bg-white/10 p-4 rounded-2xl border border-white/10 hover:bg-white/20 transition cursor-default">
+                                <span class="w-3 h-3 bg-orange-500 rounded-full shadow-[0_0_10px_rgba(249,115,22,0.8)]"></span>
+                                <span class="font-bold">Яаралтай (Гол функц алдаатай):</span>
+                                <span class="ml-auto font-black text-orange-300 underline">4-8 цаг</span>
+                            </div>
+                            <div class="flex items-center gap-4 bg-white/10 p-4 rounded-2xl border border-white/10 hover:bg-white/20 transition cursor-default">
+                                <span class="w-3 h-3 bg-blue-500 rounded-full shadow-[0_0_10px_rgba(59,130,246,0.8)]"></span>
+                                <span class="font-bold">Энгийн (Бага зэргийн саатал):</span>
+                                <span class="ml-auto font-black text-blue-300 underline">1-2 хоног</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="lg:w-1/2 grid grid-cols-2 gap-4">
+                        <div class="bg-white/5 p-8 rounded-3xl border border-white/10 text-center">
+                            <span class="text-4xl font-black block mb-2">98%</span>
+                            <p class="text-[10px] uppercase font-bold text-blue-300 tracking-widest">Амжилттай шийдвэрлэлт</p>
+                        </div>
+                        <div class="bg-white/5 p-8 rounded-3xl border border-white/10 text-center">
+                            <span class="text-4xl font-black block mb-2">15м</span>
+                            <p class="text-[10px] uppercase font-bold text-blue-300 tracking-widest">Дундаж хариу өгөх хугацаа</p>
+                        </div>
+                        <div class="bg-white/5 p-8 rounded-3xl border border-white/10 text-center col-span-2">
+                            <span class="text-lg font-bold block mb-1">Таны асуудлыг мартахгүй</span>
+                            <p class="text-[10px] text-blue-200 opacity-60">Бүх хүсэлт системд бүртгэгдэж, хяналтанд байдаг.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Human vs System (Dispute) -->
+        <section id="human-error" class="section-anchor max-w-5xl mx-auto">
+            <div class="text-center mb-16">
+                <i data-lucide="scale" class="w-12 h-12 text-blue-600 mx-auto mb-6"></i>
+                <h2 class="text-3xl font-black text-primary mb-4 uppercase tracking-tight">Хэн буруутай вэ: Хүн үү? Систем үү?</h2>
+                <p class="text-slate-500 max-w-2xl mx-auto">Байгууллагын олон хүмүүс хоорондоо санал зөрөлдөх үед үүнийг програмын алдаа гэж андуурах тохиолдол их байдаг.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-white p-10 rounded-[2.5rem] border-2 border-slate-100 shadow-sm relative overflow-hidden group hover:border-blue-200 transition-all">
+                    <div class="absolute top-0 right-0 p-4 opacity-5 group-hover:opacity-10 transition-opacity">
+                        <i data-lucide="monitor" class="w-24 h-24"></i>
+                    </div>
+                    <h3 class="text-xl font-black text-slate-800 mb-6 flex items-center gap-2">
+                        <span class="w-2 h-6 bg-blue-600 rounded-full"></span> Програмын алдаа
+                    </h3>
+                    <ul class="space-y-4 text-sm text-slate-600 font-medium">
+                        <li class="flex gap-3"><i data-lucide="x-circle" class="w-5 h-5 text-red-500 shrink-0"></i> Товчлуур дарахад ямар ч үйлдэл хийхгүй байх</li>
+                        <li class="flex gap-3"><i data-lucide="x-circle" class="w-5 h-5 text-red-500 shrink-0"></i> Дэлгэц дээр англиар "Error 500" эсвэл кодын алдаа заах</li>
+                        <li class="flex gap-3"><i data-lucide="x-circle" class="w-5 h-5 text-red-500 shrink-0"></i> Датагаа хадгалаад гарахад буцаад ороход устсан байх</li>
+                    </ul>
+                    <p class="mt-8 text-xs font-bold text-blue-600">Шийдэл: Техник багт алдааг зурагтай нь мэдээлнэ.</p>
+                </div>
+
+                <div class="bg-white p-10 rounded-[2.5rem] border-2 border-slate-100 shadow-sm relative overflow-hidden group hover:border-orange-200 transition-all">
+                    <div class="absolute top-0 right-0 p-4 opacity-5 group-hover:opacity-10 transition-opacity">
+                        <i data-lucide="users" class="w-24 h-24"></i>
+                    </div>
+                    <h3 class="text-xl font-black text-slate-800 mb-6 flex items-center gap-2">
+                        <span class="w-2 h-6 bg-orange-500 rounded-full"></span> Хүмүүсийн үл ойлголцол
+                    </h3>
+                    <ul class="space-y-4 text-sm text-slate-600 font-medium">
+                        <li class="flex gap-3"><i data-lucide="help-circle" class="w-5 h-5 text-orange-500 shrink-0"></i> "Би ирцээ бүртгүүлсэн байхад удирдлага хоцорсон гэж хаасан байна"</li>
+                        <li class="flex gap-3"><i data-lucide="help-circle" class="w-5 h-5 text-orange-500 shrink-0"></i> "Энэ даалгаврыг өөр хүн хийх ёстой байсан ч миний нэр дээр ирлээ"</li>
+                        <li class="flex gap-3"><i data-lucide="help-circle" class="w-5 h-5 text-orange-500 shrink-0"></i> "Манай дотоод дүрэм өөрчлөгдсөн ч програм дээр хуучнаараа байна"</li>
+                    </ul>
+                    <p class="mt-8 text-xs font-bold text-orange-600">Шийдэл: Audit Log (Үйлдлийн түүх) шалгаж, админтайгаа тохиролцоно.</p>
+                </div>
+            </div>
+
+            <div class="mt-12 bg-blue-50 border border-blue-100 p-8 rounded-3xl flex flex-col md:flex-row items-center gap-6">
+                <div class="w-16 h-16 bg-white rounded-2xl flex items-center justify-center shadow-sm shrink-0">
+                    <i data-lucide="info" class="text-blue-600"></i>
+                </div>
+                <div>
+                    <h4 class="font-bold text-slate-800 mb-1">Алтан дүрэм: Log хэзээ ч худал хэлдэггүй</h4>
+                    <p class="text-sm text-slate-500 leading-relaxed">Системд бүх үйлдэл "Хэн, хэзээ, юу хийсэн" гэсэн түүхтэйгээ хадгалагддаг. Хэрэв та хэн нэгэнтэй маргалдаж байвал систем дэх <strong>Үйлдлийн түүх (Activity Log)</strong>-ийг шүүж үзээрэй. Энэ нь үнэнийг хэлж өгнө.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Step-by-Step Reporting -->
+        <section id="report" class="section-anchor bg-white rounded-[3rem] border shadow-xl p-10 md:p-16 max-w-4xl mx-auto text-center">
+            <h2 class="text-3xl font-black text-primary mb-4 uppercase tracking-tight">Асуудал мэдээлэх 3 алхам</h2>
+            <p class="text-slate-500 mb-12">Бид таны асуудлыг хурдан шийдэхийн тулд танаас дараах 3 зүйл хэрэгтэй:</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+                <div class="space-y-4">
+                    <div class="w-16 h-16 bg-slate-100 text-slate-900 rounded-full flex items-center justify-center mx-auto font-black text-xl shadow-inner">1</div>
+                    <h4 class="font-bold">Зураг авах</h4>
+                    <p class="text-xs text-slate-400 leading-relaxed">Алдаа зааж байгаа дэлгэцийн зургийг (Screenshot) заавал аваарай.</p>
+                </div>
+                <div class="space-y-4">
+                    <div class="w-16 h-16 bg-slate-100 text-slate-900 rounded-full flex items-center justify-center mx-auto font-black text-xl shadow-inner">2</div>
+                    <h4 class="font-bold">Тайлбар бичих</h4>
+                    <p class="text-xs text-slate-400 leading-relaxed">Яг юу хийх гэж байхад, аль цэс дээр алдаа гарсан бэ гэдгийг тодорхой бичээрэй.</p>
+                </div>
+                <div class="space-y-4">
+                    <div class="w-16 h-16 bg-slate-100 text-slate-900 rounded-full flex items-center justify-center mx-auto font-black text-xl shadow-inner">3</div>
+                    <h4 class="font-bold">ID мэдээлэх</h4>
+                    <p class="text-xs text-slate-400 leading-relaxed">Таны хэрэглэгчийн нэр эсвэл алдаатай байгаа даалгавар, ирцийн ID-г тэмдэглээрэй.</p>
+                </div>
+            </div>
+
+            <form class="space-y-6 text-left max-w-2xl mx-auto bg-slate-50 p-8 rounded-3xl border">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div class="space-y-1">
+                        <label class="text-[10px] uppercase font-black text-slate-400 px-1">Асуудлын төрөл</label>
+                        <select class="w-full p-3 border rounded-xl outline-none focus:ring-2 focus:ring-blue-500 transition-all font-medium text-sm">
+                            <option>Нэвтэрч болохгүй байна</option>
+                            <option>Ирцийн мэдээлэл зөрүүтэй</option>
+                            <option>Систем удаан байна</option>
+                            <option>Дата хадгалагдахгүй байна</option>
+                            <option>Маргаантай асуудал</option>
+                        </select>
+                    </div>
+                    <div class="space-y-1">
+                        <label class="text-[10px] uppercase font-black text-slate-400 px-1">Яаралтай байдал</label>
+                        <select class="w-full p-3 border rounded-xl outline-none focus:ring-2 focus:ring-blue-500 transition-all font-medium text-sm">
+                            <option>Бага (Санал хүсэлт)</option>
+                            <option>Дунд (Жижиг алдаа)</option>
+                            <option>Өндөр (Ажилд саад болж буй)</option>
+                            <option>Критик (Ажил зогссон)</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="space-y-1">
+                    <label class="text-[10px] uppercase font-black text-slate-400 px-1">Тайлбар</label>
+                    <textarea rows="3" class="w-full p-4 border rounded-xl outline-none focus:ring-2 focus:ring-blue-500 transition-all text-sm font-medium resize-none" placeholder="Асуудлаа тодорхой бичнэ үү..."></textarea>
+                </div>
+                <button type="button" class="w-full bg-primary text-white py-4 rounded-xl font-black uppercase tracking-widest hover:bg-blue-900 transition-all shadow-xl shadow-blue-900/20 active:scale-[0.98]">
+                    Хүсэлт илгээх
+                </button>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Simple Footer -->
+    <footer class="bg-white border-t py-16 px-4 mt-20">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-10">
+            <div class="flex items-center gap-3">
+                <div class="bg-primary p-2 rounded-lg text-white">
+                    <i data-lucide="shield-check" class="w-5 h-5"></i>
+                </div>
+                <span class="text-xl font-black text-primary tracking-tight uppercase">ТУС СОЛЮШН</span>
+            </div>
+            <p class="text-xs text-slate-400 font-bold tracking-[0.2em] uppercase">© 2024 Tus Solution LLC | Системтэй удирдлага - Сэтгэл ханамжтай ажил</p>
+            <div class="flex gap-6 text-xs font-black text-slate-400 uppercase tracking-widest">
+                <a href="#" class="hover:text-primary">Нууцлал</a>
+                <a href="#" class="hover:text-primary">Гэрээ</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize icons
+        lucide.createIcons();
+
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
